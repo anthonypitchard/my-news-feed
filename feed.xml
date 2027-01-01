@@ -3,7 +3,7 @@
   <channel>
     <title>Мониторинг: вдц океан</title>
     <link>https://github.com</link>
-    <description>Автоматическая лента по нишевым и региональным источникам</description>
+    <description>Автоматическая лента по всем одобренным источникам</description>
     <item>
       <title>[Google RU] В Приморском крае сотрудники Следственного комитета и ВДЦ «Океан» в рамках Эстафеты добрых дел передали знамя эстафеты командованию легендарного барка «Седов» - Следственного комитета Российской Федерации по Приморскому - Следственный комитет Российской Федерации</title>
       <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXNfMXBZYWZXLWhtcElmZERwX3hpY055eEh4SklSMEdtR3M5azF3LU9tWmFqNjVjREdUbXp6dkVFRk1aYUE1NlNBMjVlRkljT2JzZnk4dlRCODczSTA4RHNkeUVFWEFSVkpmN2YtX2JmRjZBNUg5Vzl5bGxnNy1scXZUcDNhenZ6Mmd0ag?oc=5</link>
@@ -87,6 +87,12 @@
       <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OTlhLMlBhT3VJS2dMSmlKZlpyWFhxWHhlc3NjMkZwQXMzWVliZHhkaC05THJjakhCWjJVR2MwLWVHRVF5TTFCb2xB?oc=5</link>
       <guid>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OTlhLMlBhT3VJS2dMSmlKZlpyWFhxWHhlc3NjMkZwQXMzWVliZHhkaC05THJjakhCWjJVR2MwLWVHRVF5TTFCb2xB?oc=5</guid>
       <pubDate>Tue, 29 Dec 2026 05:04:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Google RU] Во Владивостоке на центральной площади пройдет концерт с фейерверком - Московский Комсомолец</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFYwb2wyY05kYll2Ni13QjU0ZWJHYm1PbndXYkF2eG96VXBOdlNoaE85akpyZGJJaFVHOUpyeGNZRjdoaE5VMFhKUUpTVUNsSWdkTDgyMDAzdnBrZDFoT2ZXWVZWTHMwTWN3NEZvZ1NRUm0tQk82OGdSaVg5N3dyUURaMXo2SWJBYkMwTU5XNFBCemlCaUl5aXRpejJHTmhJSjI1RlJnYTREYk1XYzd0a9IBtgFBVV95cUxOS1lHMWtmRmF5WjVxdEVETVpBaEk1YlRuajlncnFkUUlVbnJSdnFEdXotellSQkViRjF0ZWFlZ3dmeGxFQjRWVy1UdC1LOHIyOER5Y01BdW01MllvLU5oN0JaOTJEWHBWUWVEY1c4QkV0QjZCOTFtMk13T2JLWjlkWXYwbE9WbGZORFg1XzJlS2ZPbGVieE9ldnZDQkc0MVpDcHlKOVpZdDcwUGVXRW01MW9EYWlPUQ?oc=5</link>
+      <guid>https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFYwb2wyY05kYll2Ni13QjU0ZWJHYm1PbndXYkF2eG96VXBOdlNoaE85akpyZGJJaFVHOUpyeGNZRjdoaE5VMFhKUUpTVUNsSWdkTDgyMDAzdnBrZDFoT2ZXWVZWTHMwTWN3NEZvZ1NRUm0tQk82OGdSaVg5N3dyUURaMXo2SWJBYkMwTU5XNFBCemlCaUl5aXRpejJHTmhJSjI1RlJnYTREYk1XYzd0a9IBtgFBVV95cUxOS1lHMWtmRmF5WjVxdEVETVpBaEk1YlRuajlncnFkUUlVbnJSdnFEdXotellSQkViRjF0ZWFlZ3dmeGxFQjRWVy1UdC1LOHIyOER5Y01BdW01MllvLU5oN0JaOTJEWHBWUWVEY1c4QkV0QjZCOTFtMk13T2JLWjlkWXYwbE9WbGZORFg1XzJlS2ZPbGVieE9ldnZDQkc0MVpDcHlKOVpZdDcwUGVXRW01MW9EYWlPUQ?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 05:19:50 +0000</pubDate>
     </item>
     <item>
       <title>[Google RU] Катки, лыжи, ёлочные игрушки и грифоны – фотоитоги декабря - Новости Владивостока на VL.ru</title>
@@ -563,40 +569,142 @@
       <pubDate>Mon, 21 Dec 2026 00:06:25 +0000</pubDate>
     </item>
     <item>
-      <title>[Google RU] Олимпиада «Москва — столица многонациональной России» прошла на площадке ВДЦ «Океан» - Московский педагогический государственный университет</title>
-      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE5GdWgwTS1NbXZUVUtVMW1IYkt5dS10VFZ5WG5QR3drOEMzMzRXdkRSbUlGWlllSnR6UlRiV3FKVUZEUmJGVzg5RHRKR3lIdW9HUWMtNUc1Znp2Nk5HNlVhVU9nQXkyZW9hcnNRWXQxVlg?oc=5</link>
-      <guid>https://news.google.com/rss/articles/CBMicEFVX3lxTE5GdWgwTS1NbXZUVUtVMW1IYkt5dS10VFZ5WG5QR3drOEMzMzRXdkRSbUlGWlllSnR6UlRiV3FKVUZEUmJGVzg5RHRKR3lIdW9HUWMtNUc1Znp2Nk5HNlVhVU9nQXkyZW9hcnNRWXQxVlg?oc=5</guid>
-      <pubDate>Sun, 04 Oct 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[Yahoo] Артек — Википедия</title>
       <link>https://ru.wikipedia.org/wiki/Артек</link>
       <guid>https://ru.wikipedia.org/wiki/Артек</guid>
-      <pubDate>Fri, 01 Jan 2027 02:51:16 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 03:00:17 +0000</pubDate>
     </item>
     <item>
       <title>[Yahoo] ВДЦ «Океан» открывает приём заявок на 3 смену «ВОИН ...</title>
       <link>https://max.ru/minobr_tverreg/AaK8bNwcYfU</link>
       <guid>https://max.ru/minobr_tverreg/AaK8bNwcYfU</guid>
-      <pubDate>Fri, 01 Jan 2027 02:51:16 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 03:00:17 +0000</pubDate>
     </item>
     <item>
       <title>[Yahoo] Спорт как образ жизни: школьники из Республики Хакасия стали ...</title>
       <link>https://r-19.ru/news/education/203641/</link>
       <guid>https://r-19.ru/news/education/203641/</guid>
-      <pubDate>Fri, 01 Jan 2027 02:51:16 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 03:00:17 +0000</pubDate>
     </item>
     <item>
       <title>[Yahoo] Школьники из Хакасии стали участниками «Кубка четырёх стихий ...</title>
       <link>https://www.vg-news.ru/news/culture-and-sports/123525/</link>
       <guid>https://www.vg-news.ru/news/culture-and-sports/123525/</guid>
-      <pubDate>Fri, 01 Jan 2027 02:51:16 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 03:00:17 +0000</pubDate>
     </item>
     <item>
       <title>[Yahoo] Всероссийский детский центр «Смена»</title>
       <link>https://xn--80ajufr.xn--d1acj3b/</link>
       <guid>https://xn--80ajufr.xn--d1acj3b/</guid>
-      <pubDate>Fri, 01 Jan 2027 02:51:16 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 03:00:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Завершение программы «Кубок четырёх стихий»</title>
+      <link>https://habarovsk.monavista.ru/news/5413224/</link>
+      <guid>https://habarovsk.monavista.ru/news/5413224/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] George Ivensiya – Telegram</title>
+      <link>https://t.me/s/georgeivensiya?before=55667</link>
+      <guid>https://t.me/s/georgeivensiya?before=55667</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Хроники Гераней – Telegram</title>
+      <link>https://t.me/s/geranium_chronicles?before=101370</link>
+      <guid>https://t.me/s/geranium_chronicles?before=101370</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Файзуллин: подъезды в Дудинке выглядят так, будто там никогда ...</title>
+      <link>https://dzen.ru/a/azDZ6N9wAQzKCera</link>
+      <guid>https://dzen.ru/a/azDZ6N9wAQzKCera</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Shot: Причиной смерти Тарасовой стала сердечная патология на ...</title>
+      <link>https://dzen.ru/a/azECQ8-rWCRY2Gru</link>
+      <guid>https://dzen.ru/a/azECQ8-rWCRY2Gru</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Нерюнгринцы добились успеха в конкурсе</title>
+      <link>https://neryungri.monavista.ru/news/5411101/</link>
+      <guid>https://neryungri.monavista.ru/news/5411101/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Репостеры/TG/Дзен] Руслан Гладенко – Telegram</title>
+      <link>https://t.me/s/hladenkor?before=7979</link>
+      <guid>https://t.me/s/hladenkor?before=7979</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] Ленинградский наблюдатель — ЖЖ</title>
+      <link>https://olegkolobov.livejournal.com/</link>
+      <guid>https://olegkolobov.livejournal.com/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] nedogurok — ЖЖ</title>
+      <link>https://nedogurok.livejournal.com/</link>
+      <guid>https://nedogurok.livejournal.com/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] Beobaxter — ЖЖ</title>
+      <link>https://beobaxter.livejournal.com/</link>
+      <guid>https://beobaxter.livejournal.com/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] user8481006 — все посты пользователя по времени</title>
+      <link>https://pikabu.ru/@user8481006</link>
+      <guid>https://pikabu.ru/@user8481006</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] a_beskotti — ЖЖ</title>
+      <link>https://a-beskotti.livejournal.com/</link>
+      <guid>https://a-beskotti.livejournal.com/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] juve99 — ЖЖ</title>
+      <link>https://juve99.livejournal.com/</link>
+      <guid>https://juve99.livejournal.com/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ОК/ЖЖ/Пикабу] Про "ГОССРАСТРЕЛ" | Пикабу</title>
+      <link>https://pikabu.ru/story/pro_gossrastrel_14667463</link>
+      <guid>https://pikabu.ru/story/pro_gossrastrel_14667463</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Пресс-релизы/TenChat/Interfax] Всё, что нужно знать о подготовке к конкурсному отбору на ...</title>
+      <link>https://max.ru/orlyata_rus/AaLAK7EPGwQ</link>
+      <guid>https://max.ru/orlyata_rus/AaLAK7EPGwQ</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Пресс-релизы/TenChat/Interfax] Как удар США по Кубе скажется на российско-американском ...</title>
+      <link>https://www.interfax-russia.ru/view/kak-udar-ssha-po-kube-skazhetsya-na-rossiysko-amerikanskom-vzaimodeystvii</link>
+      <guid>https://www.interfax-russia.ru/view/kak-udar-ssha-po-kube-skazhetsya-na-rossiysko-amerikanskom-vzaimodeystvii</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Пресс-релизы/TenChat/Interfax] Лавины сошли на автодорогу в горах Дагестана (версия 2)</title>
+      <link>https://www.interfax-russia.ru/south-and-north-caucasus/news/laviny-soshli-na-avtodorogu-v-gorah-dagestana-versiya-2</link>
+      <guid>https://www.interfax-russia.ru/south-and-north-caucasus/news/laviny-soshli-na-avtodorogu-v-gorah-dagestana-versiya-2</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Пресс-релизы/TenChat/Interfax] Подарок, который растопит лед и согреет душу — карта на ...</title>
+      <link>https://max.ru/loverepublic_official/AaKyj9B1BPQ</link>
+      <guid>https://max.ru/loverepublic_official/AaKyj9B1BPQ</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
